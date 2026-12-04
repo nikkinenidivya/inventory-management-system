@@ -1,0 +1,50 @@
+[
+    {
+        "product_id": "P001",
+        "name": "Wireless Mouse",
+        "category": "Electronics",
+        "price": 799.0,
+        "quantity": 24,
+        "minimum_stock": 5
+    },
+    {
+        "product_id": "P002",
+        "name": "Notebook",
+        "category": "Stationery",
+        "price": 60.0,
+        "quantity": 8,
+        "minimum_stock": 10
+    },
+    {
+        "product_id": "P003",
+        "name": "Water Bottle",
+        "category": "Accessories",
+        "price": 349.0,
+        "quantity": 15,
+        "minimum_stock": 4
+    },
+    {
+        "product_id": "P004",
+        "name": "USB-C Cable",
+        "category": "Electronics",
+        "price": 299.0,
+        "quantity": 3,
+        "minimum_stock": 5
+    },
+    {
+        "product_id": "p101",
+        "name": "Laptop",
+        "category": "Electronics",
+        "price": 45000.0,
+        "quantity": 11,
+        "minimum_stock": 3
+    },
+    {
+        "product_id": "p102",
+        "name": "Bag",
+        "category": "Leather",
+        "price": 500.0,
+        "quantity": 5,
+        "minimum_stock": 3
+    }
+]
